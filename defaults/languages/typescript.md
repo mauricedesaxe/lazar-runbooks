@@ -1,6 +1,6 @@
 # TypeScript defaults
 
-These defaults ground [philosophy/code-style.md](../../philosophy/code-style.md) and [philosophy/engineering-principles.md](../../philosophy/engineering-principles.md) in TypeScript. Originally adapted from Lauren Tan's pstack TypeScript guidelines (MIT).
+These defaults ground [philosophy/code-style.md](../../philosophy/code-style.md) and [philosophy/engineering-principles.md](../../philosophy/engineering-principles.md) in TypeScript. Originally adapted from Lauren Tan's pstack TypeScript guidelines (MIT; see [NOTICE](../../NOTICE)).
 
 Inspect existing repository libraries first and reuse established schema and Result conventions (Zod, Effect, or neverthrow) rather than mixing models. Keep pure business logic plain.
 

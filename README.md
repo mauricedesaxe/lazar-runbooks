@@ -49,4 +49,4 @@ flowchart LR
 
 ## License
 
-MIT. See [LICENSE](LICENSE). External thinkers and primary sources are credited inline in each document.
+MIT + No Claude License (MITNC-1.0). See [LICENSE](LICENSE). Third-party upstream copyright notices are preserved in [NOTICE](NOTICE). External thinkers and primary sources are credited inline in each document.
