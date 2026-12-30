@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:08,750
+Lazar Runbooks is a public handbook for software developers. It explains how to start, build and release a project.
+
+2
+00:00:08,750 --> 00:00:17,500
+Read it on GitHub. There's nothing to install. The first page links to sixteen guides, grouped into three folders.
+
+3
+00:00:17,500 --> 00:00:26,958
+For example, starting a web app? The kickoff checklist says to set up automatic checks and a preview site before building features.
+
+4
+00:00:26,958 --> 00:00:34,583
+The philosophy folder explains how to make design decisions. If one app does the job, why add a second service?
+
+5
+00:00:34,583 --> 00:00:42,875
+The code style guide shows how to put that into practice. Keep the rules for orders together, so readers know where to look.
+
+6
+00:00:42,875 --> 00:00:54,167
+The defaults folder suggests tools when your project hasn't already chosen them. Start with Postgres for a web app. A static site may need no database.
+
+7
+00:00:54,167 --> 00:01:03,583
+Only open the language guide that matches your project. Each one recommends ways to check incoming data, catch mistakes and test your code.
+
+8
+00:01:03,583 --> 00:01:12,833
+The checklists folder covers ten jobs. The delivery guide, for instance, explains which checks to run now and which can wait.
+
+9
+00:01:12,833 --> 00:01:21,583
+On every proposed change, check the code rules and run the relevant tests. Together they should take no more than five minutes.
+
+10
+00:01:21,583 --> 00:01:30,833
+Then test 8 to 10 changes together. If the batch fails, keep the last good version for release while you fix the problem.
+
+11
+00:01:30,833 --> 00:01:39,083
+Before shipping, use the testing and review guides. Can the test catch the bug? Has someone else checked the change?
+
+12
+00:01:39,083 --> 00:01:48,875
+Changing stored data? The migration checklist explains how to move it safely. The observability guide shows what to record if a request fails.
+
+13
+00:01:48,875 --> 00:01:57,708
+Changing a screen? The design checklist asks whether people know what to do next. The video guide shows how to demonstrate it.
+
+14
+00:01:57,708 --> 00:02:06,625
+When old code surprises you, trace the original decision. When you write up what you found, put the answer first.
+
+15
+00:02:06,625 --> 00:02:15,458
+You don't need to read everything. Start with the guide that fits today's decision, and keep your project's own rules where they differ.
+

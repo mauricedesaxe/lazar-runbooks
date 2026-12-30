@@ -4,6 +4,10 @@ Plain Markdown engineering philosophy, technology defaults, and operational chec
 
 No agent skill wrappers, no YAML frontmatter, no custom CLI tooling, and no repo pollution. Read these documents directly when starting a new project, adopting an existing codebase, or checking a pull request before it ships. A repository's own conventions and CI always win on its turf.
 
+https://github.com/user-attachments/assets/c3516284-b0e7-445f-8d51-fd9942ac0a53
+
+**Handbook video (2:15).** A narrated walkthrough of what the guides cover and when to open each, with captions on screen. [Download the video](media/lazar-runbooks-handbook.mp4?raw=true), view its [cover image](media/handbook-cover.png) or [read its captions (SRT)](media/lazar-runbooks-handbook.srt).
+
 ```mermaid
 flowchart LR
     A["1. Start or adopt a repo"] --> B["checklists/new-project-kickoff.md"]
