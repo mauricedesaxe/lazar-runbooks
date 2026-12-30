@@ -21,7 +21,7 @@ flowchart LR
 
 1. **Day one on a new or adopted project.** Open [checklists/new-project-kickoff.md](checklists/new-project-kickoff.md) and [checklists/ci-and-delivery.md](checklists/ci-and-delivery.md). Get GitHub Actions CI, strict linting, and preview deployments working before writing feature code.
 2. **Design and architecture calls.** Check [philosophy/engineering-principles.md](philosophy/engineering-principles.md) and [defaults/stack-and-architecture.md](defaults/stack-and-architecture.md) before adding a service, queue, cache, or abstraction.
-3. **Research, specs, and decisions.** Use [checklists/project-knowledge.md](checklists/project-knowledge.md) to choose where each one lives and to keep it searchable.
+3. **Research, specs, and decisions.** Use [checklists/project-knowledge.md](checklists/project-knowledge.md) to choose where each one lives and to keep it searchable. [Lazar Library](https://github.com/mauricedesaxe/lazar-library) is one working implementation of that searchable library, though any tool that meets the checklist works. It is MIT + No Claude licensed (MITNC-1.0), and its search needs Gemini and TurboPuffer accounts.
 4. **Writing and reviewing code.** Apply [philosophy/code-style.md](philosophy/code-style.md), the matching language guide under `defaults/languages/`, and [checklists/code-review.md](checklists/code-review.md).
 5. **Before shipping.** Run through [checklists/testing-and-proof.md](checklists/testing-and-proof.md), [checklists/database-migrations.md](checklists/database-migrations.md), [checklists/ux-and-ui-audit.md](checklists/ux-and-ui-audit.md), and [checklists/observability.md](checklists/observability.md) as they apply.
 

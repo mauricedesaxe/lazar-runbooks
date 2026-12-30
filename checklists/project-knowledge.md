@@ -52,6 +52,8 @@ Validate these fields on every write and reject a note that lacks one. Free-form
 | `status` | One of a short fixed list, such as `current`, `unverified`, or `superseded`. |
 | `date` | When the finding was true or the feedback was given. Listing and search must use this same date. |
 
+[Lazar Library](https://github.com/mauricedesaxe/lazar-library) is one working implementation of the library and these fields, and any tool that follows this section works. It requires only `kind` on a note, so it does not by itself reject a note without a `project`, `status`, or `date`. It is MIT + No Claude licensed (MITNC-1.0), and its search needs Gemini and TurboPuffer accounts.
+
 - [ ] Give every note a stable ID and a version that increases on each edit.
 - [ ] Filter by all four fields together, and search by meaning as well as by words.
 - [ ] Link the original source and say when it was read. Keep negative results, so nobody repeats a dead end.
