@@ -32,7 +32,7 @@ Pick the matching guide under `defaults/languages/` and lock dependencies with r
 
 Follow [defaults/stack-and-architecture.md](../defaults/stack-and-architecture.md) and [checklists/database-migrations.md](database-migrations.md):
 
-- [ ] Provision Postgres as the single authoritative store (or SQLite + Litestream for local/CLI tools).
+- [ ] Provision Postgres as the single authoritative store (or SQLite + Litestream for local/CLI tools). If that local store holds notes or records, [Lazar Library](https://github.com/mauricedesaxe/lazar-library) is one working implementation (MIT + No Claude, MITNC-1.0; its search needs Gemini and TurboPuffer accounts).
 - [ ] Configure forward-only SQL migrations tested against real Postgres in CI (both empty DB and production-shaped seed).
 - [ ] Add a Postgres migration linter (such as Squawk) to catch unsafe table locks.
 - [ ] Provision S3-compatible object storage (Cloudflare R2 default) for binary uploads via short-lived signed URLs.

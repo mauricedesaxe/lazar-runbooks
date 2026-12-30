@@ -19,7 +19,7 @@ flowchart TD
 ## Data storage
 
 - **Default to Postgres.** Use Postgres on a dedicated host for web-hosted applications.
-- **Use SQLite with Litestream** only for local-first apps, desktop tools, CLIs with a local store, or edge/IoT devices.
+- **Use SQLite with Litestream** only for local-first apps, desktop tools, CLIs with a local store, or edge/IoT devices. [Lazar Library](https://github.com/mauricedesaxe/lazar-library) is one working implementation of a local store on SQLite, with Litestream setup steps (MIT + No Claude, MITNC-1.0; its search needs Gemini and TurboPuffer accounts).
 - **Skip a database** for static blogs, documentation sites, and small catalogs.
 - **Keep one authoritative store per piece of state.** Do not add Redis, a read replica, or a separate search index until you have a measured problem, a sync strategy with named failure modes, and an accepted operational cost. Use Postgres full-text search and native indexes before adding another system.
 - **Use native database features.** Use transactions, constraints, indexes, and SQL directly. Avoid ORM abstractions that erase database capabilities to preserve a hypothetical database swap. Keep durable domain data exportable.
