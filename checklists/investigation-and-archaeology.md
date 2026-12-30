@@ -55,3 +55,5 @@ When an investigation precedes a refactor or feature change, end with an explici
 - **Change:** Target behavior that is safe to update or simplify.
 - **Avoid:** Known traps, rejected alternatives, or past regressions documented in history.
 - **Risk:** Open unknowns where historical evidence was thin or missing, and how you will verify them safely.
+
+Save what you found so the next reader does not repeat the search. [checklists/project-knowledge.md](project-knowledge.md) says where evidence and recovered decisions go, and how to record a reason nobody can find.

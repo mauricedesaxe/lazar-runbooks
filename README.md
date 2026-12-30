@@ -21,8 +21,9 @@ flowchart LR
 
 1. **Day one on a new or adopted project.** Open [checklists/new-project-kickoff.md](checklists/new-project-kickoff.md) and [checklists/ci-and-delivery.md](checklists/ci-and-delivery.md). Get GitHub Actions CI, strict linting, and preview deployments working before writing feature code.
 2. **Design and architecture calls.** Check [philosophy/engineering-principles.md](philosophy/engineering-principles.md) and [defaults/stack-and-architecture.md](defaults/stack-and-architecture.md) before adding a service, queue, cache, or abstraction.
-3. **Writing and reviewing code.** Apply [philosophy/code-style.md](philosophy/code-style.md), the matching language guide under `defaults/languages/`, and [checklists/code-review.md](checklists/code-review.md).
-4. **Before shipping.** Run through [checklists/testing-and-proof.md](checklists/testing-and-proof.md), [checklists/database-migrations.md](checklists/database-migrations.md), [checklists/ux-and-ui-audit.md](checklists/ux-and-ui-audit.md), and [checklists/observability.md](checklists/observability.md) as they apply.
+3. **Research, specs, and decisions.** Use [checklists/project-knowledge.md](checklists/project-knowledge.md) to choose where each one lives and to keep it searchable.
+4. **Writing and reviewing code.** Apply [philosophy/code-style.md](philosophy/code-style.md), the matching language guide under `defaults/languages/`, and [checklists/code-review.md](checklists/code-review.md).
+5. **Before shipping.** Run through [checklists/testing-and-proof.md](checklists/testing-and-proof.md), [checklists/database-migrations.md](checklists/database-migrations.md), [checklists/ux-and-ui-audit.md](checklists/ux-and-ui-audit.md), and [checklists/observability.md](checklists/observability.md) as they apply.
 
 ## Index
 
@@ -50,6 +51,7 @@ flowchart LR
 - [checklists/code-review.md](checklists/code-review.md). Cross-model adversarial review rubric, round-capped triage, atomic pull requests, and clean linear Git history.
 - [checklists/proof-videos.md](checklists/proof-videos.md). Narrated browser proof recording standards: human cursor pace, click rings, synchronized captions, and clean window framing.
 - [checklists/investigation-and-archaeology.md](checklists/investigation-and-archaeology.md). Tracing why code works a given way using git history, PR threads, and explicit confidence calibration.
+- [checklists/project-knowledge.md](checklists/project-knowledge.md). One home for each piece of project knowledge: evidence in a searchable library, commitments in Git, pointers instead of copies, decision records, honest offline behavior, and blind retrieval tests.
 
 ## License
 
