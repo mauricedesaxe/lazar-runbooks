@@ -8,6 +8,7 @@ Run this checklist on day one when starting a new repository or adopting an exis
 - [ ] Configure `.gitignore` (include `.hypothesis/`, `testdata/rapid/`, local `.env*`, build artifacts) and `.gitattributes` (mark machine-generated files `linguist-generated=true`).
 - [ ] Avoid append-only conflict hotspots: do not require every PR to edit a single shared `CHANGELOG.md` or monolithic registry file.
 - [ ] Enforce conventional commit subjects (`type(scope): summary`) in CI.
+- [ ] Declare where decisions, specs, and research live in the repository's own instructions file, following [checklists/project-knowledge.md](project-knowledge.md).
 
 ## 2. CI and preview deployments (first priority)
 
