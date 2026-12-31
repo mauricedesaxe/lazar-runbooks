@@ -52,7 +52,7 @@ Validate these fields on every write and reject a note that lacks one. Free-form
 | `status` | One of a short fixed list, such as `current`, `unverified`, or `superseded`. |
 | `date` | When the finding was true or the feedback was given. Listing and search must use this same date. |
 
-[Lazar Library](https://github.com/mauricedesaxe/lazar-library) is one working implementation of the library and these fields, and any tool that follows this section works. It requires only `kind` on a note, so it does not by itself reject a note without a `project`, `status`, or `date`. It is MIT + No Claude licensed (MITNC-1.0), and its search needs Gemini and TurboPuffer accounts.
+[Lazar Library](https://github.com/mauricedesaxe/lazar-library) is one working implementation of the library and these fields, and any tool that follows this section works. Since [v0.5.0](https://github.com/mauricedesaxe/lazar-library/releases/tag/v0.5.0) a host can require `project`, `status`, and the effective date on every note as well as `kind`, and check `project` against a registered list. A host that sets none of these still requires only `kind`. It is MIT + No Claude licensed (MITNC-1.0), and its search needs Gemini and TurboPuffer accounts.
 
 - [ ] Give every note a stable ID and a version that increases on each edit.
 - [ ] Filter by all four fields together, and search by meaning as well as by words.
